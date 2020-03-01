@@ -12,7 +12,7 @@
     1. Automatically by website registration
     1. Manually by admin or chapter (check and cash)
 1. Membership expiration
-    1. Automatic membership expiration
+    1. Automatic website account expiration
     1. Automatic send membership expiration reminder emails
 1. Member registration
     1. Website
