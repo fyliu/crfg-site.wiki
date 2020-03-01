@@ -23,3 +23,9 @@
         1. Send check to Inc.
         1. Send check to chapter or cash at meetings
             1. Chapter sends Inc. portion to Inc.
+1. Magazine downloads
+    1. Visibility
+        1. Members can view issues published within their membership periods
+        1. Life members can view all issues
+    1. Download protection
+        1. Only logged in users should be able to download files
