@@ -1,16 +1,24 @@
 # Requirements
 1. Membership list
     1. Import existing members from list (csv)
-    1. Exportable membership list.
-    1. Chapters will have access to verify Inc. membership status
-    1. Chapters will have access to maintain their own members
-1. Add members
+    1. Admin
+        1. Export membership list
+        1. Add/update members manually
+    1. Chapter
+        1. Verify Inc. membership status
+        1. Add/update their own members manually
+        1. Export chapter membership list
+1. Add/update members
     1. Automatically by website registration
-    1. Manually by admin (check and cash)
+    1. Manually by admin or chapter (check and cash)
 1. Membership expiration
     1. Automatic membership expiration
-    1. Automatic send membership expiration emails
-1. Chapter membership
-    1. Chapters can choose to collect membership dues on website on a separate page than the Inc. membership registrations
-    1. Chapters can collect dues manually or externally, and manually mark chapter members and enter expiration dates
-    1. Chapters will be able to export a list of their members (for meeting attendance)
+    1. Automatic send membership expiration reminder emails
+1. Member registration
+    1. Website
+        1. Form for Inc. membership
+        1. [Optional] Form for chapter membership for those with active Inc. memberships. Funds go directly to chapter
+    1. Manual
+        1. Send check to Inc.
+        1. Send check to chapter or cash at meetings
+            1. Chapter sends Inc. portion to Inc.
