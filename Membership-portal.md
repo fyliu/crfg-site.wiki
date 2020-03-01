@@ -16,8 +16,9 @@
     1. Automatic send membership expiration reminder emails
 1. Member registration
     1. Website
-        1. Form for Inc. membership
-        1. [Optional] Form for chapter membership for those with active Inc. memberships. Funds go directly to chapter
+        1. Form to collect Inc. membership dues
+        1. [Optional] Form to collect chapter membership dues for those with active Inc. memberships. Funds go directly to chapter accounts via their own paypal/stript/etc.
+            1. Chapter sends Inc. portion to Inc.
     1. Manual
         1. Send check to Inc.
         1. Send check to chapter or cash at meetings
