@@ -1,0 +1,10 @@
+= Piwigo gallery
+
+== Testing setup
+
+.docker-piwigo startup
+[source,bash]
+----
+cd src/docker-compose_configs/docker-piwigo
+docker-compose up
+----
