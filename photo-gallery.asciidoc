@@ -8,3 +8,7 @@
 cd src/docker-compose_configs/docker-piwigo
 docker-compose up
 ----
+
+=== References
+* https://github.com/mathieuruellan/docker-piwigo
+* https://github.com/moritzheiber/piwigo-docker (not used)
